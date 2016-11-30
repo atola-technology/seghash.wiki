@@ -1,6 +1,6 @@
 seghash is a free tool that allows to:
-• calculate segmented hashes of image
-• verify calculated segmented hashes 
+* calculate segmented hashes of image
+* verify calculated segmented hashes 
 
 ### How segmented hashing is it different from regular hashing?
 
